@@ -23,8 +23,8 @@ jobs:                                  # aca van todos los jobs
         with:
           node-version: '20'           # version especifica de Node
         
-        name: Install Dependencies
+      - name: Install Dependencies
         run: npm install                # instala dependencias del proyecto
         
-        name: Run Tests
+      - name: Run Tests
         run: npm test                   # ejecuta los tests definidos en package.json
